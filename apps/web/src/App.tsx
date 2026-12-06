@@ -421,10 +421,6 @@ export default function App() {
             {/* Clean Architectural Hero */}
             <div className="rounded-3xl border border-zinc-200/80 bg-white px-8 py-7 shadow-[0_1px_2px_rgba(0,0,0,0.03),0_12px_32px_-12px_rgba(0,0,0,0.05)]">
               <div className="space-y-2.5">
-                <div className="inline-flex items-center gap-2 rounded-full border border-zinc-200/80 bg-zinc-50 px-3.5 py-1 text-sm font-medium tracking-tight text-zinc-600">
-                  <span className="h-2 w-2 rounded-full bg-blue-600" />
-                  Surgical OOXML Studio · Word In → Word &amp; Exact PDF Out
-                </div>
                 <h1 className="text-3xl font-semibold tracking-tight text-zinc-900 sm:text-4xl">
                   Tailor your resume without breaking layout.
                 </h1>
@@ -442,7 +438,7 @@ export default function App() {
                       AI Engine Configuration
                     </h2>
                     <p className="mt-1 text-sm text-zinc-500">
-                      Leave Model blank to auto-detect the best available model on your key. Encrypted locally with Web Crypto (AES-GCM) so you stay connected on future visits.
+                      Leave Model blank to auto-detect the best available model on your key.
                     </p>
                   </div>
                   <div className="flex items-center gap-2">
