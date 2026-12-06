@@ -1,0 +1,18 @@
+{
+  "name": "resume-alterer",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/web"
+  ],
+  "scripts": {
+    "dev": "bun --filter @resume-alterer/web dev",
+    "build": "bun --filter @resume-alterer/web build",
+    "preview": "bun --filter @resume-alterer/web preview",
+    "test": "bun test packages/"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}
